@@ -73,7 +73,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$6,699**, transparent on the [solution page](https://miracuves.com/postmates-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$3,299**, transparent on the [solution page](https://miracuves.com/postmates-clone/#pricing) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -111,7 +111,7 @@ TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 {MX_NAME}         MXEats
 {CATEGORY}        Food Delivery & Restaurant Ordering Platform
 {DEMO_WEB}        mxeats.mimeld.com
-{PRICE}           $6,699
+{PRICE}           $3,299
 {SLUG}            postmates-clone
 {SOLUTION_URL}    https://miracuves.com/postmates-clone/
 {VERTICAL}        food_delivery
